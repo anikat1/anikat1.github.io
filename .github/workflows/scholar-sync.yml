@@ -1,0 +1,66 @@
+name: Google Scholar sync
+
+# Checks the Google Scholar profile in .github/scholar-sync/config.json once a
+# month. When it finds publications that are not on publication.html yet, it
+# adds them on a branch and opens a pull request for review. Nothing reaches
+# the live site until that pull request is merged.
+
+on:
+  schedule:
+    - cron: "23 16 1 * *"   # 1st of every month, 16:23 UTC (8:23 AM Pacific in winter)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: scholar-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BRANCH: scholar-sync/updates
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Skip if a sync pull request is already open
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh pr list --head "$BRANCH" --state open --json number --jq 'length')
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != "0" ]; then
+            echo "::notice::A Scholar sync pull request is already open. Merge or close it and the next run will continue."
+          fi
+
+      - name: Check Google Scholar and update publication.html
+        id: sync
+        if: steps.open.outputs.count == '0'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          python3 .github/scholar-sync/sync.py apply --provider auto \
+            --report "$RUNNER_TEMP/scholar-report.md"
+
+      - name: Open a pull request
+        if: steps.open.outputs.count == '0' && steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add publication.html .github/scholar-sync/state.json
+          git commit -m "Add new publications from Google Scholar"
+          git push --force origin "$BRANCH"
+          gh pr create --base "$BASE" --head "$BRANCH" \
+            --title "New publications from Google Scholar" \
+            --body-file "$RUNNER_TEMP/scholar-report.md" \
+            --assignee "$OWNER"
