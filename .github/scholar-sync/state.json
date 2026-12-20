@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "seen": {
+    "4Aw4_1sAAAAJ:hC7cP41nSMkC": {
+      "title": "Adapting segment anything model (SAM) to experimental datasets via fine-tuning on GAN-based simulation: A case study in additive manufacturing",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:qUcmZB5y_30C": {
+      "title": "Counter Data Paucity through Adversarial Invariance Encoding: A Case Study on Modeling Battery Thermal Runaway",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:QIV2ME_5wuYC": {
+      "title": "Explaining Neural Spike Activity for Simulated Bio-plausible Network through Deep Sequence Learning",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:9ZlFYXVOiuMC": {
+      "title": "Quantifying the power system resilience of the us power grid through weather and power outage data mapping",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:IWHjjKOFINEC": {
+      "title": "Attention for causal relationship discovery from biological neural dynamics",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:Wp0gIr-vW9MC": {
+      "title": "MatPhase: Material phase prediction for Li-ion Battery Reconstruction using Hierarchical Curriculum Learning",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:_kc_bZDykSQC": {
+      "title": "Li-ion Battery Material phase prediction through Hierarchical Curriculum Learning",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:MXK_kJrjxJIC": {
+      "title": "Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the United States",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:Zph67rFs4hoC": {
+      "title": "COVID-19 pandemic ramifications on residential Smart homes energy use load profiles",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:YOwf2qJgpHMC": {
+      "title": "Identification of critical infrastructure via pagerank",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:ULOm3_A8WrAC": {
+      "title": "Efficient contingency analysis in power systems via network trigger nodes",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:3fE2CSJIrl8C": {
+      "title": "Actionable insights in urban multivariate time-series",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:kNdYIx-mwKoC": {
+      "title": "Explainable and Network-Based Approaches for Decision-making in Emergency Management",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:0EnyYjriUFMC": {
+      "title": "Deepcovid: An operational deep learning-driven framework for explainable real-time covid-19 forecasting",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:hqOjcs7Dif8C": {
+      "title": "Steering a historical disease forecasting model under a pandemic: Case of flu and covid-19",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:qxL8FJ1GzNcC": {
+      "title": "Aditya Prakash B",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:4TOpqqG69KYC": {
+      "title": "Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the US (preprint)",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:KlAtU1dfN6UC": {
+      "title": "Alexander Rodríguez, Anika Tabassum, Jiaming Cui, Jiajia Xie, Javen Ho, Pulak Agarwal",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:8k81kl-MbHgC": {
+      "title": "Toward quantifying vulnerabilities in critical infrastructure systems",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:UebtZRa9Y70C": {
+      "title": "Cut-n-reveal: Time series segmentations with explanations",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:M3ejUd6NZC8C": {
+      "title": "DeepCOVID: An Operational Deep Learning-driven Framework for Explainable Real-time COVID-19 Forecasting (preprint)",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:WF5omc3nYNoC": {
+      "title": "Tracking and analyzing dynamics of news-cycles during global pandemics: a historical perspective",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:ufrVoPGSRksC": {
+      "title": "Quantification of energy cost savings through optimization and control of appliances within smart neighborhood homes",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:YsMSGLbcyi4C": {
+      "title": "Urban-Net: A System to Understand and Analyze Critical Infrastructure Networks for Emergency Management",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:IjCSPb-OGe4C": {
+      "title": "Data mining critical infrastructure systems: Models and tools",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:d1gkVwhDpl0C": {
+      "title": "Dynamic group trip planning queries in spatial databases",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:eQOLeE2rZwMC": {
+      "title": "Appendix of Urban-Net: A System to Understand and Analyze Critical Infrastructure Networks for Emergency Management",
+      "status": "on_page",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:L8Ckcad2t8MC": {
+      "title": "Power outage forecasting for system resiliency during extreme weather events",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:ZeXyd9-uunAC": {
+      "title": "A Comprehensive Model for Analyzing the Effects of Power Outages on Customers",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:mVmsd5A6BfQC": {
+      "title": "Reinforcement learning as a parsimonious alternative to prediction cascades: A case study on image segmentation",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:dhFuZR0502QC": {
+      "title": "Predicting power outage during extreme weather events with EAGLE-I and NWS datasets",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:4DMP91E08xMC": {
+      "title": "Rule-based Quantification to Identify Crucial Power System Components for Mitigating Disaster Impact",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:aqlVkmm33-oC": {
+      "title": "Graph-based cascading impact estimation for identifying crucial infrastructure components",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:UeHWp8X0CEIC": {
+      "title": "Collection management tweets project fall 2017",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:2osOgNQ5qMEC": {
+      "title": "University ranking prediction system by analyzing influential global performance indicators",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:5nxA0vEk-isC": {
+      "title": "Actionable Insights in Multivariate Time-series for Urban Analytics",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:qjMakFHDy7sC": {
+      "title": "Automatic contextual commit message generation: A two-phase conversion approach",
+      "status": "added",
+      "date": "2026-12-20"
+    },
+    "4Aw4_1sAAAAJ:7PzlFSSx8tAC": {
+      "title": "Predicting power outage during extreme weather with eagle-i and nws datasets",
+      "status": "skipped",
+      "reason": "looks like 'Oak Ridge National Lab'",
+      "date": "2026-12-20"
+    }
+  },
+  "last_run": "2026-12-20T10:03:24+00:00"
+}
