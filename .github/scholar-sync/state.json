@@ -148,8 +148,9 @@
     },
     "4Aw4_1sAAAAJ:mVmsd5A6BfQC": {
       "title": "Reinforcement learning as a parsimonious alternative to prediction cascades: A case study on image segmentation",
-      "status": "added",
-      "date": "2026-12-20"
+      "status": "ignored",
+      "date": "2026-12-20",
+      "reason": "duplicate of the AAAI 2024 entry already on the page"
     },
     "4Aw4_1sAAAAJ:dhFuZR0502QC": {
       "title": "Predicting power outage during extreme weather events with EAGLE-I and NWS datasets",
@@ -173,13 +174,15 @@
     },
     "4Aw4_1sAAAAJ:2osOgNQ5qMEC": {
       "title": "University ranking prediction system by analyzing influential global performance indicators",
-      "status": "added",
-      "date": "2026-12-20"
+      "status": "ignored",
+      "date": "2026-12-20",
+      "reason": "left off by choice"
     },
     "4Aw4_1sAAAAJ:5nxA0vEk-isC": {
       "title": "Actionable Insights in Multivariate Time-series for Urban Analytics",
-      "status": "added",
-      "date": "2026-12-20"
+      "status": "ignored",
+      "date": "2026-12-20",
+      "reason": "duplicate of the ACM CIKM 2021 entry already on the page"
     },
     "4Aw4_1sAAAAJ:qjMakFHDy7sC": {
       "title": "Automatic contextual commit message generation: A two-phase conversion approach",
