@@ -386,7 +386,14 @@ H2_RE = re.compile(r"<h2\b[^>]*>(.*?)</h2>", re.S | re.I)
 LIST_RE = re.compile(r"<(ul|ol)\b[^>]*>", re.I)
 
 
-def insert_entries(page_html: str, by_cat: dict[str, list[str]], cfg: dict) -> str:
+def last_year(text: str) -> int | None:
+    years = re.findall(r"\b(?:19|20)\d{2}\b", text)
+    return int(years[-1]) if years else None
+
+
+def insert_entries(page_html: str, by_cat: dict[str, list[tuple[int | None, str]]], cfg: dict) -> str:
+    """Insert each (year, html) entry into its section, keeping newest-first order:
+    before the first existing item from the same year or earlier."""
     for cat, entries in by_cat.items():
         if not entries:
             continue
@@ -395,15 +402,31 @@ def insert_entries(page_html: str, by_cat: dict[str, list[str]], cfg: dict) -> s
         if not heading:
             raise SetupError(f"No <h2> containing '{cfg['sections'][cat]}' in the page "
                              "(edit 'sections' in config.json).")
-        lst = LIST_RE.search(page_html, heading.end())
-        nxt = H2_RE.search(page_html, heading.end())
-        if not lst or (nxt and nxt.start() < lst.start()):
-            raise SetupError(f"No <ul>/<ol> after the '{cfg['sections'][cat]}' heading.")
-        after = page_html[lst.end():]
-        ind = re.match(r"\s*?\n([ \t]*)<li", after)
-        indent = ind.group(1) if ind else "        "
-        block = "".join(f"\n{indent}{e}\n" for e in entries)
-        page_html = page_html[:lst.end()] + block + after
+        for year, entry in sorted(entries, key=lambda e: e[0] or 0, reverse=True):
+            lst = LIST_RE.search(page_html, heading.end())
+            nxt = H2_RE.search(page_html, heading.end())
+            if not lst or (nxt and nxt.start() < lst.start()):
+                raise SetupError(f"No <ul>/<ol> after the '{cfg['sections'][cat]}' heading.")
+            close = re.compile(rf"</{lst.group(1)}\s*>", re.I).search(page_html, lst.end())
+            end = close.start() if close else len(page_html)
+            starts = [m.start() for m in re.finditer(r"<li\b", page_html[lst.end():end], re.I)]
+            starts = [lst.end() + s for s in starts]
+            indent = "        "
+            if starts:
+                line_start = page_html.rfind("\n", 0, starts[0]) + 1
+                indent = re.match(r"[ \t]*", page_html[line_start:starts[0]]).group(0)
+            target = end
+            for i, s in enumerate(starts):
+                item_end = starts[i + 1] if i + 1 < len(starts) else end
+                y = last_year(strip_tags(page_html[s:item_end]))
+                if year and y and y <= year:
+                    target = s
+                    break
+            line_start = page_html.rfind("\n", 0, target) + 1
+            if page_html[line_start:target].strip():      # list item shares a line with other markup
+                page_html = page_html[:target] + f"\n{indent}{entry}\n\n{indent}" + page_html[target:]
+            else:
+                page_html = page_html[:line_start] + f"{indent}{entry}\n\n" + page_html[line_start:]
     return page_html
 
 
@@ -534,7 +557,7 @@ def run(args) -> int:
     report = make_report(plan, skipped, on_page, provider, args.command, cfg)
     changed = False
     if args.command == "apply":
-        by_cat = {c: [entry_html(a, cfg) for a in items] for c, items in plan.items()}
+        by_cat = {c: [(a.get("year"), entry_html(a, cfg)) for a in items] for c, items in plan.items()}
         if any(by_cat.values()):
             page_path.write_text(insert_entries(page.html, by_cat, cfg), encoding="utf-8")
             changed = True
