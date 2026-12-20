@@ -1,0 +1,74 @@
+{
+  "scholar_id": "4Aw4_1sAAAAJ",
+  "page": "publication.html",
+  "me": {
+    "display": "Anika Tabassum",
+    "first_name": "Anika",
+    "last_name": "Tabassum"
+  },
+  "sections": {
+    "conference": "Journals and Conference",
+    "workshop": "Workshops",
+    "preprint": "Pre-print",
+    "dissertation": "Dissertation"
+  },
+  "patterns": {
+    "skip": [
+      "Oak Ridge National Lab",
+      "OSTI",
+      "technical report",
+      "tech. rep",
+      "patent",
+      "poster",
+      "abstract",
+      "presentation",
+      "slides",
+      "dataset",
+      "zenodo",
+      "figshare",
+      "APS Division",
+      "Bulletin of the American Physical Society"
+    ],
+    "dissertation": [
+      "thesis",
+      "dissertation"
+    ],
+    "workshop": [
+      "workshop"
+    ],
+    "preprint": [
+      "arxiv",
+      "biorxiv",
+      "medrxiv",
+      "chemrxiv",
+      "techrxiv",
+      "preprint",
+      "ssrn",
+      "research square",
+      "openreview"
+    ]
+  },
+  "venue_aliases": {
+    "arXiv preprint": "arXiv",
+    "SIGKDD Explorations": "ACM SIGKDD Explorations",
+    "Neural Information Processing Systems": "NeurIPS",
+    "AAAI Conference on Artificial Intelligence": "AAAI",
+    "Innovative Applications of Artificial Intelligence": "IAAI",
+    "International Conference on Big Data": "IEEE BigData",
+    "International Conference on Image Processing": "IEEE ICIP",
+    "Information and Knowledge Management": "ACM CIKM",
+    "Knowledge Discovery and Data Mining": "ACM SIGKDD",
+    "Transactions on Intelligent Systems and Technology": "ACM TIST",
+    "International Conference on Learning Representations": "ICLR",
+    "International Conference on Machine Learning": "ICML",
+    "Computer Vision and Pattern Recognition": "CVPR",
+    "Empirical Methods in Natural Language Processing": "EMNLP",
+    "Association for Computational Linguistics": "ACL",
+    "IEEE Access": "IEEE Access",
+    "Energy and Buildings": "Energy and Buildings",
+    "Resilience Week": "IEEE Resilience Week",
+    "Probabilistic Methods Applied to Power Systems": "PMAPS"
+  },
+  "min_year": 2017,
+  "max_detail_lookups": 12
+}
